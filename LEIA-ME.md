@@ -23,3 +23,11 @@ Pizzas (05, 10) não têm prato, não precisaram de conserto.
   os 9 hambúrgueres escaneados (01, 02, 06, 07, 08, 11, 12, 13, 15).
 - **Sushi** (GUARDADO, não fazer agora) com o visual **B – Azulejo**. Nome escolhido: **Maré Alta Sushi**.
   Ainda não há modelos 3D de sushi.
+
+## Repositório no GitHub
+`maroli-projetos/novo-cardapio` (privado) — https://github.com/maroli-projetos/novo-cardapio
+Em outro computador: `git clone https://github.com/maroli-projetos/novo-cardapio.git`, depois
+`cd novo-cardapio/ferramentas && npm install` (só para refazer modelos). Para ver o site:
+`cd forno-e-fogao && node servidor.mjs` e abrir http://localhost:8772.
+É um projeto separado do cardápio do Lincoln (repositório cardapio-ar), que não deve ser alterado daqui.
+Os cardápios são DEMONSTRAÇÃO: nenhum pedido é feito, nada é cobrado.
