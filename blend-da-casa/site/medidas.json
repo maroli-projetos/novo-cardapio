@@ -1,0 +1,110 @@
+{
+ "foto-01": {
+  "tipo": "lanche",
+  "diametro": 11.2,
+  "altura": 11.5,
+  "base": "tábua redonda Ø 17,4 cm",
+  "foto": true,
+  "alvo": {
+   "x": -0.0015,
+   "z": -0.0022,
+   "y": 0.0678
+  }
+ },
+ "foto-02": {
+  "tipo": "lanche",
+  "diametro": 16,
+  "altura": 8.2,
+  "base": "tábua redonda Ø 26,5 cm",
+  "foto": true,
+  "alvo": {
+   "x": -0.0057,
+   "z": 0.0072,
+   "y": 0.0623
+  }
+ },
+ "foto-06": {
+  "tipo": "lanche",
+  "diametro": 11.5,
+  "altura": 6.6,
+  "base": "tábua redonda Ø 17,6 cm",
+  "foto": true,
+  "alvo": {
+   "x": -0.0008,
+   "z": 0.0002,
+   "y": 0.0433
+  }
+ },
+ "foto-07": {
+  "tipo": "lanche",
+  "diametro": 12,
+  "altura": 8.2,
+  "base": "tábua redonda Ø 17,6 cm",
+  "foto": true,
+  "alvo": {
+   "x": 0.0055,
+   "z": 0.0025,
+   "y": 0.0514
+  }
+ },
+ "foto-08": {
+  "tipo": "lanche",
+  "diametro": 14.6,
+  "altura": 9,
+  "base": "tábua redonda Ø 17,5 cm",
+  "foto": true,
+  "alvo": {
+   "x": 0.0003,
+   "z": -0.0002,
+   "y": 0.0553
+  }
+ },
+ "foto-11": {
+  "tipo": "lanche",
+  "diametro": 11.8,
+  "altura": 8.4,
+  "base": "tábua redonda Ø 17,7 cm",
+  "foto": true,
+  "alvo": {
+   "x": 0.0027,
+   "z": -0.0039,
+   "y": 0.0523
+  }
+ },
+ "foto-12": {
+  "tipo": "lanche",
+  "diametro": 14.1,
+  "altura": 11.5,
+  "base": "tábua redonda Ø 17,6 cm",
+  "foto": true,
+  "alvo": {
+   "x": 0.0008,
+   "z": 0.0045,
+   "y": 0.0677
+  }
+ },
+ "foto-13": {
+  "tipo": "lanche",
+  "diametro": 11.4,
+  "altura": 9.7,
+  "base": "tábua redonda Ø 17,3 cm",
+  "foto": true,
+  "alvo": {
+   "x": 0.0022,
+   "z": 0.0053,
+   "y": 0.0589
+  }
+ },
+ "foto-15": {
+  "tipo": "lanche",
+  "diametro": 14.6,
+  "altura": 8.3,
+  "base": "tábua redonda Ø 17,5 cm",
+  "foto": true,
+  "alvo": {
+   "x": -0.0002,
+   "z": -0.0015,
+   "y": 0.0519
+  }
+ }
+}

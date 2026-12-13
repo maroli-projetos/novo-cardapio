@@ -575,7 +575,7 @@ a { color: inherit; }
     mv.addEventListener("load", () => {
       mv.removeAttribute("min-camera-orbit");
       mv.jumpCameraToGoal();
-      requestAnimationFrame(() => { const r = mv.getCameraOrbit().radius; if (r > 0) mv.setAttribute("min-camera-orbit", `auto auto ${r.toFixed(4)}m`); });
+      setTimeout(() => { const r = mv.getCameraOrbit().radius; if (r > 0) mv.setAttribute("min-camera-orbit", `auto auto ${r.toFixed(4)}m`); }, 60);
     });
   }
   travarZoom(mvF); travarZoom($("mv-abertura"));

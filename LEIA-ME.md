@@ -31,3 +31,7 @@ Em outro computador: `git clone https://github.com/maroli-projetos/novo-cardapio
 `cd forno-e-fogao && node servidor.mjs` e abrir http://localhost:8772.
 É um projeto separado do cardápio do Lincoln (repositório cardapio-ar), que não deve ser alterado daqui.
 Os cardápios são DEMONSTRAÇÃO: nenhum pedido é feito, nada é cobrado.
+
+## Ver no computador
+Ligue um servidor na pasta `novo-cardapio` (`python -m http.server 8771`) e abra http://localhost:8771 —
+a página inicial tem os dois cardápios: Forno & Fogão (pizzas e pratos) e Blend da Casa (9 hambúrgueres).
