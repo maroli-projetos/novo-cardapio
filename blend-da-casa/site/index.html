@@ -345,6 +345,8 @@ a { color: inherit; }
   const cm = (v) => v.toLocaleString("pt-BR", { maximumFractionDigits: 1 }) + " cm";
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const VER = 1; // aumente quando trocar um modelo, para o celular não usar o arquivo antigo
+  // mensagem que aparece embaixo, dentro da realidade aumentada do iPhone
+  const FAIXA_IOS = "#" + new URLSearchParams({ checkoutTitle: "Gire o lanche com dois dedos", checkoutSubtitle: "Tamanho real (100%): ele não aumenta", callToAction: "Entendi" }).toString().replace(/\+/g, "%20");
   const COM_USDZ = { includes: (m) => /^foto-/.test(m) }; // modelos feitos por foto têm .usdz (fotos-3d/usdz.mjs)
   const tem3d = (it) => !!(it.modelo || it.variantes);
   const capa = (m) => `capas/${m}.webp`;
@@ -373,7 +375,7 @@ a { color: inherit; }
   // prato em destaque na abertura
   const dest = porId[window.DESTAQUE] || ITENS[0], mvA = $("mv-abertura");
   mvA.src = `modelos/mini/${dest.modelo}.glb?v=${VER}`; mvA.dataset.completo = `modelos/${dest.modelo}.glb?v=${VER}`;
-  mvA.setAttribute("ios-src", `modelos/${dest.modelo}.usdz?v=${VER}`); mvA.alt = `${dest.nome} em 3D`;
+  mvA.setAttribute("ios-src", `modelos/${dest.modelo}.usdz?v=${VER}${FAIXA_IOS}`); mvA.alt = `${dest.nome} em 3D`;
   $("palco-nome").textContent = dest.nome; $("palco-sub").textContent = dest.sub;
 
   // ---------- cartões ----------
@@ -486,7 +488,7 @@ a { color: inherit; }
     mvF.setAttribute("camera-orbit", "25deg 72deg auto");
     if (!so && mvF.getAttribute("src") !== `modelos/${v.modelo}.glb?v=${VER}`) {
       // modelos feitos por foto têm um arquivo pronto para o iPhone (.usdz), feito por fotos-3d/para-ar.mjs
-      if (COM_USDZ.includes(v.modelo)) mvF.setAttribute("ios-src", `modelos/${v.modelo}.usdz?v=${VER}`); else mvF.removeAttribute("ios-src");
+      if (COM_USDZ.includes(v.modelo)) mvF.setAttribute("ios-src", `modelos/${v.modelo}.usdz?v=${VER}${FAIXA_IOS}`); else mvF.removeAttribute("ios-src");
       mvF.src = `modelos/${v.modelo}.glb?v=${VER}`;
     }
     mvF.alt = `${atual.nome} em 3D`;
@@ -540,6 +542,15 @@ a { color: inherit; }
   }
   function aviso(t) { const a = $("aviso"); a.textContent = t; a.classList.add("on"); clearTimeout(aviso.t); aviso.t = setTimeout(() => a.classList.remove("on"), 4200); }
   const celular = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  // Android: abre o visualizador do Google só no modo câmera (mode=ar_only: sem a aba "3D", onde dava para
+  // girar e ver embaixo da tábua), tamanho travado em 100% (resizable=false) e a mensagem no título.
+  function sceneViewer(url) {
+    const arq = new URL(url, location.href); arq.hash = "";
+    const volta = new URL(location.href); volta.hash = "sem-ar";
+    const p = new URLSearchParams({ mode: "ar_only", resizable: "false", disable_occlusion: "true", title: "Gire o lanche com dois dedos · tamanho real (100%)" });
+    location.href = `intent://arvr.google.com/scene-viewer/1.2?${p.toString().replace(/\+/g, "%20")}&file=${encodeURIComponent(arq.toString())}#Intent;scheme=https;package=com.google.android.googlequicksearchbox;action=android.intent.action.VIEW;S.browser_fallback_url=${encodeURIComponent(volta.toString())};end;`;
+  }
+  if (location.hash === "#sem-ar") { history.replaceState(null, "", location.pathname); setTimeout(() => aviso("Este celular não abriu a realidade aumentada. Instale ou atualize o app do Google e o Google Play Services para RA."), 600); }
   function arCom(mv) {
     // Android com WebXR: realidade aumentada própria (gira com um dedo); senão, o visualizador do celular
     const xr = window.AR_MESA;
@@ -549,6 +560,7 @@ a { color: inherit; }
       xr.falhou = () => aviso("Não deu para abrir a câmera. Tente de novo apontando para uma mesa bem iluminada.");
       xr.abrir(completo); return true;
     }
+    if (/Android/i.test(navigator.userAgent) && mv.canActivateAR && completo) { sceneViewer(completo); return true; }
     if (mv.canActivateAR) { if (mv.dataset.completo && mv.src !== completo) mv.src = completo; mv.activateAR(); return true; }
     return false;
   }

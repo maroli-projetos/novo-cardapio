@@ -108,7 +108,7 @@ async function iniciar(pedido, modeloP) {
     const giro = new THREE.Group(); giro.add(m); giro.name = "giro";
     grupo.add(giro, sombra(Math.max(tam.x, tam.z) / 2));
     pronto = true;
-    dica.textContent = "Aponte para a mesa e mova o celular devagar";
+    dica.textContent = "Aponte para a mesa e mova o celular devagar · depois gire o lanche com dois dedos";
   }).catch(() => { dica.textContent = "Não deu para carregar o lanche. Verifique a internet."; });
 
   const ref = renderer.xr.getReferenceSpace();
@@ -152,7 +152,7 @@ async function iniciar(pedido, modeloP) {
     grupo.visible = true; colocado = true; escolhendo = false; alvo.visible = false;
     lugar.hidden = false;
     dica.textContent = "Gire o lanche com dois dedos · ele está em tamanho real (100%)";
-    clearTimeout(colocar.t); colocar.t = setTimeout(() => { if (sessao === s && !escolhendo) dica.style.opacity = "0"; }, 4500);
+    clearTimeout(colocar.t); colocar.t = setTimeout(() => { if (sessao === s && !escolhendo) dica.style.opacity = "0"; }, 9000);
   }
   lugar.onclick = () => {
     escolhendo = true; dica.style.opacity = "1";
