@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Visual C — Verde noite</title>
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Work+Sans:wght@400;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Nunito+Sans:wght@400;700;800&family=Playfair+Display:ital,wght@0,600;0,800;1,500&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#ececea;color:#222;font:16px/1.5 system-ui,sans-serif}
+.pg{max-width:1240px;margin:0 auto;padding:32px 20px 60px}
+h1{font-size:28px;margin:0 0 4px} .intro{color:#555;margin:0 0 28px}
+h2.sec{font-size:20px;margin:36px 0 14px}
+.nomes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.nome{background:#fff;border-radius:18px;padding:22px;border:1px solid #ddd}
+.nome .n{font-size:13px;font-weight:700;color:#888;letter-spacing:.1em}
+.nome h3{margin:6px 0 6px;font-size:30px;line-height:1.1}
+.nome p{margin:0;color:#555;font-size:15px}
+.visuais{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:start}
+@media(max-width:1000px){.nomes,.visuais{grid-template-columns:1fr}}
+.rot{font-weight:700;margin:0 0 8px}.rot small{display:block;font-weight:400;color:#555}
+.pal{display:flex;gap:6px;margin:8px 0 12px}.pal i{width:34px;height:34px;border-radius:50%;border:1px solid rgba(0,0,0,.15)}
+/* celular */
+.cel{max-width:380px;border-radius:34px;overflow:hidden;border:9px solid #111;box-shadow:0 20px 40px -20px rgba(0,0,0,.5);background:var(--bg);color:var(--ink);font-family:var(--corpo)}
+.topo{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--linha)}
+.marca{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--acc);color:var(--acc-ink);font:800 15px var(--titulo)}
+.topo b{font:700 15px var(--titulo);flex:1}
+.ic{width:34px;height:34px;border-radius:50%;border:1px solid var(--linha);display:grid;place-items:center;font-size:15px}
+.ped{background:var(--acc);color:var(--acc-ink);border-radius:999px;padding:7px 14px;font-weight:700;font-size:13px}
+.hero{padding:18px 16px 6px}
+.kick{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--acc2)}
+.hero h4{font-family:var(--titulo);font-size:32px;line-height:1.02;margin:6px 0 10px;font-weight:var(--tw)}
+.hero h4 em{color:var(--acc2);font-style:var(--em)}
+.palco{margin:0 16px;border-radius:22px;background:var(--palco);position:relative;overflow:hidden}
+.palco model-viewer{width:100%;height:250px;--poster-color:transparent}
+.selo{position:absolute;top:10px;right:10px;background:var(--acc);color:var(--acc-ink);font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:999px}
+.med{display:flex;gap:16px;padding:0 14px 12px;font-size:12px;color:var(--mut)}.med b{display:block;color:var(--ink);font-size:15px}
+.bts{display:flex;gap:8px;padding:14px 16px}
+.b1{flex:1;text-align:center;background:var(--acc);color:var(--acc-ink);border-radius:var(--raio);padding:11px;font-weight:700;font-size:14px}
+.b2{flex:1;text-align:center;border:1px solid var(--linha);border-radius:var(--raio);padding:11px;font-weight:700;font-size:14px}
+.cats{display:flex;gap:8px;padding:4px 16px 12px;overflow:hidden}
+.cats span{border:1px solid var(--linha);border-radius:999px;padding:6px 12px;font-size:13px;white-space:nowrap}
+.cats span.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.item{display:flex;gap:12px;margin:0 16px 16px;padding:12px;border-radius:18px;background:var(--card);border:1px solid var(--linha)}
+.item .f{width:74px;height:74px;border-radius:14px;background:var(--palco);flex:none}
+.item h5{margin:0;font:var(--tw) 17px var(--titulo)} .item p{margin:2px 0 6px;font-size:12.5px;color:var(--mut)}
+.item .pr{font-weight:800;color:var(--acc2)}
+.tema{font-size:12px;color:#555;margin-top:10px}
+/* A – Cantina terracota */
+.A{--bg:#f6eee2;--card:#fffaf2;--ink:#2b1d14;--mut:#7a6656;--linha:#e3d5c2;--acc:#c4532d;--acc-ink:#fff;--acc2:#b2462a;--palco:radial-gradient(110% 90% at 50% 35%,#fffaf2,#efe2cf);--titulo:"Fraunces",Georgia,serif;--corpo:"Work Sans",sans-serif;--tw:900;--em:italic;--raio:14px}
+/* B – Azulejo */
+.B{--bg:#f7f8fc;--card:#fff;--ink:#14204a;--mut:#5a6489;--linha:#d6dbee;--acc:#1f3fa8;--acc-ink:#fff;--acc2:#1f3fa8;--palco:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Cpath d='M20 4 36 20 20 36 4 20Z' fill='none' stroke='%23e2e7f7' stroke-width='2'/%3E%3Ccircle cx='20' cy='20' r='4' fill='%23f2b632' opacity='.35'/%3E%3C/svg%3E");--titulo:"Bricolage Grotesque",sans-serif;--corpo:"Nunito Sans",sans-serif;--tw:800;--em:normal;--raio:10px}
+.B .b1{background:#f2b632;color:#14204a}.B .selo{background:#f2b632;color:#14204a}
+/* C – Verde noite */
+.C{--bg:#0f2a20;--card:#143428;--ink:#f3ead7;--mut:#a9b8a9;--linha:#2a4a3c;--acc:#d9a441;--acc-ink:#0f2a20;--acc2:#e2b65c;--palco:radial-gradient(110% 90% at 50% 35%,#1f4a39,#0d241b);--titulo:"Playfair Display",Georgia,serif;--corpo:"Manrope",sans-serif;--tw:800;--em:italic;--raio:999px}
+</style></head><body><div class="pg" style="max-width:460px"><p style="margin:0 0 14px"><a href="index.html">← ver as 3 propostas</a></p>
+<div>
+ <p class="rot">Visual C — Verde noite<small>Fontes Playfair Display + Manrope. Verde-garrafa e dourado, elegante, de restaurante mais sofisticado.</small></p>
+ <div class="pal"><i style="background:#0f2a20"></i><i style="background:#d9a441"></i><i style="background:#f3ead7"></i><i style="background:#143428"></i></div>
+ <div class="cel C">
+  <div class="topo"><div class="marca">G</div><b>Garfo Cheio</b><div class="ic">☀</div><div class="ped">Pedir</div></div>
+  <div class="hero"><div class="kick">Cardápio em 3D</div><h4>Veja o prato na mesa <em>antes de pedir.</em></h4></div>
+  <div class="palco"><span class="selo">Tamanho real</span><model-viewer src="modelos/10-limpo.glb" camera-controls auto-rotate max-camera-orbit="auto 86deg auto" camera-orbit="25deg 66deg auto" field-of-view="26deg" environment-image="neutral" exposure="1.05" shadow-intensity="1.1" interaction-prompt="none"></model-viewer>
+   <div class="med"><div><b>29 cm</b>diâmetro</div><div><b>4,9 cm</b>altura</div></div></div>
+  <div class="bts"><div class="b1">Ver na minha mesa</div><div class="b2">Cardápio</div></div>
+  <div class="cats"><span>Pratos feitos</span><span>Massas</span><span class="on">Pizzas</span><span>Feijoada</span></div>
+  <div class="item"><div class="f"></div><div><h5>Pizza de calabresa</h5><p>Calabresa fatiada e cebola</p><span class="pr">R$ 00,00</span></div></div>
+ </div>
+ <p class="tema">Claro: creme com verde-garrafa e dourado.</p>
+</div>
+</div></body></html>

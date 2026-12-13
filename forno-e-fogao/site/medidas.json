@@ -1,0 +1,74 @@
+{
+ "foto-03": {
+  "tipo": "prato",
+  "diametro": 24.8,
+  "altura": 5.9,
+  "base": "tábua redonda Ø 24,6 cm",
+  "foto": true,
+  "alvo": {
+   "x": 0.0027,
+   "z": 0.0051,
+   "y": 0.0492
+  }
+ },
+ "foto-04": {
+  "tipo": "prato",
+  "diametro": 23.6,
+  "altura": 6.5,
+  "base": "tábua redonda Ø 26,4 cm",
+  "foto": true,
+  "alvo": {
+   "x": -0.0004,
+   "z": 0.0043,
+   "y": 0.0534
+  }
+ },
+ "foto-05": {
+  "tipo": "pizza",
+  "diametro": 20.8,
+  "altura": 3,
+  "base": "tábua redonda Ø 28,8 cm",
+  "foto": true,
+  "alvo": {
+   "x": -0.0008,
+   "z": -0.0026,
+   "y": 0.0373
+  }
+ },
+ "foto-09": {
+  "tipo": "prato",
+  "diametro": 23.4,
+  "altura": 5.9,
+  "base": "tábua redonda Ø 26,3 cm",
+  "foto": true,
+  "alvo": {
+   "x": 0.005,
+   "z": 0.0003,
+   "y": 0.0502
+  }
+ },
+ "foto-10": {
+  "tipo": "pizza",
+  "diametro": 22,
+  "altura": 2.5,
+  "base": "tábua redonda Ø 28,9 cm",
+  "foto": true,
+  "alvo": {
+   "x": 0.0014,
+   "z": -0.0041,
+   "y": 0.036
+  }
+ },
+ "foto-14": {
+  "tipo": "prato",
+  "diametro": 22.3,
+  "altura": 6.6,
+  "base": "tábua redonda Ø 25 cm",
+  "foto": true,
+  "alvo": {
+   "x": 0.0002,
+   "z": 0.0052,
+   "y": 0.0527
+  }
+ }
+}
