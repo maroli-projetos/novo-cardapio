@@ -344,7 +344,7 @@ a { color: inherit; }
   const fmt = (v) => v.toLocaleString("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   const cm = (v) => v.toLocaleString("pt-BR", { maximumFractionDigits: 1 }) + " cm";
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const VER = 1; // aumente quando trocar um modelo, para o celular não usar o arquivo antigo
+  const VER = 2; // aumente quando trocar um modelo, para o celular não usar o arquivo antigo
   // mensagem que aparece embaixo, dentro da realidade aumentada do iPhone
   const FAIXA_IOS = "#" + new URLSearchParams({ checkoutTitle: "Gire o prato com dois dedos", checkoutSubtitle: "Tamanho real (100%): ele não aumenta", callToAction: "Entendi" }).toString().replace(/\+/g, "%20");
   const COM_USDZ = { includes: (m) => /^foto-/.test(m) }; // modelos feitos por foto têm .usdz (fotos-3d/usdz.mjs)
