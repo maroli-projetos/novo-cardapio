@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <circle cx="100" cy="100" r="100" fill="#2a0d12"/>
+  <circle cx="100" cy="100" r="88" fill="none" stroke="#d4b07a" stroke-width="1.6"/>
+  <circle cx="100" cy="100" r="83" fill="none" stroke="#d4b07a" stroke-width=".6" opacity=".6"/>
+  <path d="M100 40 C108 52 112 58 106 68 C104 62 100 60 98 56 C96 62 92 64 92 70 C86 62 90 52 100 40 Z" fill="#d4b07a"/>
+  <text x="100" y="122" text-anchor="middle" font-family="'Bodoni Moda', Didot, 'Times New Roman', serif" font-style="italic" font-size="50" fill="#f5ebdd">F&amp;F</text>
+  <line x1="66" y1="138" x2="134" y2="138" stroke="#d4b07a" stroke-width="1.2"/>
+  <text x="100" y="160" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d4b07a" letter-spacing="4">FORNO · FOGÃO</text>
+</svg>
