@@ -1,4 +1,4 @@
-// Cardápio do Forno & Fogão (versão elegante) — pizzas e comida caseira, com os pratos em 3D no tamanho real.
+// Cardápio do Forno & Fogão (versão 02) — pizzas e comida caseira, com os pratos em 3D no tamanho real.
 // Para mudar preço ou descrição, edite aqui. "modelo" é o arquivo em modelos/<modelo>.glb (e .usdz para o iPhone).
 // pedir: link do botão "Fazer pedido" (WhatsApp, iFood, Anota AI...). Enquanto estiver vazio, o botão avisa que ainda não há link.
 window.LOJA = {

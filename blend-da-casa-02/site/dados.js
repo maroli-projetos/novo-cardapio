@@ -1,4 +1,4 @@
-// Cardápio da Blend da Casa (opção preta) — hambúrgueres artesanais em 3D, no tamanho real. DEMONSTRAÇÃO: nada é cobrado.
+// Cardápio da Blend da Casa (versão 02) — hambúrgueres artesanais em 3D, no tamanho real. DEMONSTRAÇÃO: nada é cobrado.
 // Para mudar preço ou descrição, edite aqui. "modelo" é o arquivo em modelos/<modelo>.glb (e .usdz para o iPhone).
 // pedir: link do botão "Fazer pedido". Vazio = o botão avisa que é um cardápio de demonstração.
 window.LOJA = {

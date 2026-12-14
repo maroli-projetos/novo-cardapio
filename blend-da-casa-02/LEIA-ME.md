@@ -1,4 +1,4 @@
-# Blend da Casa — opção preta (elegante)
+# Blend da Casa 02 — preto e dourado
 
 Segunda opção de visual da Blend da Casa: preto e dourado, fontes Cormorant Garamond + Jost, tema escuro por padrão.
 A opção terracota continua em `../blend-da-casa`.

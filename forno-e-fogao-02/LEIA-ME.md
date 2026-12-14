@@ -1,4 +1,4 @@
-# Forno & Fogão — versão elegante (vinho e dourado)
+# Forno & Fogão 02 — vinho e dourado
 
 Segunda opção de visual do Forno & Fogão: vinho/bordô, creme e dourado, fontes Bodoni Moda + Mulish.
 A versão verde continua em `../forno-e-fogao`.
