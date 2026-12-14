@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <circle cx="100" cy="100" r="100" fill="#0b0b0b"/>
+  <circle cx="100" cy="100" r="88" fill="none" stroke="#c9a96e" stroke-width="1.6"/>
+  <circle cx="100" cy="100" r="83" fill="none" stroke="#c9a96e" stroke-width=".6" opacity=".6"/>
+  <g fill="none" stroke="#c9a96e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M64 84 Q64 52 100 52 Q136 52 136 84 Z"/>
+    <path d="M60 94 Q80 102 100 94 Q120 86 140 94"/>
+    <rect x="62" y="102" width="76" height="11" rx="5.5"/>
+    <path d="M64 121 H136 Q136 138 100 138 Q64 138 64 121 Z"/>
+  </g>
+  <g fill="#c9a96e"><circle cx="86" cy="67" r="1.8"/><circle cx="100" cy="62" r="1.8"/><circle cx="114" cy="67" r="1.8"/></g>
+  <text x="100" y="166" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#c9a96e" letter-spacing="5">BLEND</text>
+</svg>
