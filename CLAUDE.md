@@ -42,5 +42,4 @@ e abrir `/capas.html` com o navegador visível.
 1. `ferramentas/`: `reduzir.mjs` → `para-ar.mjs` → `fundo-tabua.mjs` → `usdz.mjs` (iPhone) → `mini.mjs` (cards)
    — ver `forno-e-fogao/preparar-modelos.sh`. Pratos com prato de cerâmica: antes, `lateral-prato.mjs`.
 2. Aumente `const VER` no `index.html` dos cardápios que usam o modelo (o celular baixa o arquivo novo).
-3. Os escaneamentos originais (`NN-limpo.glb`) ficam só no PC antigo, em
-   `C:\Users\Camila\projetos\cardapio-ar\lincoln\fotos-3d\novos` (fora do git). Só são necessários para refazer do zero.
+3. Os escaneamentos originais (`NN-limpo.glb`, ponto de partida de cada modelo) estão em `modelos-originais/`.
